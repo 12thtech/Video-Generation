@@ -1,0 +1,20 @@
+{
+  "name": "lighthouse-loop",
+  "version": "1.0.0",
+  "description": "A seamless 12-second lighthouse animation drawn with HTML5 Canvas, previewed in the browser and rendered to MP4 with FFmpeg.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "render": "node render.mjs",
+    "render:4k": "node render.mjs --width 3840 --height 2160 --out out/lighthouse-4k.mp4",
+    "poster": "node render.mjs --poster",
+    "serve": "npx --yes http-server -c-1 -p 8080 ."
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65",
+    "ffmpeg-static": "^5.2.0"
+  },
+  "engines": {
+    "node": ">=18.17"
+  }
+}
